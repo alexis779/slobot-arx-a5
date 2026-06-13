@@ -7,6 +7,11 @@ name = "slobot-arx-a5"
 version = "0.1.0"
 requires-python = ">=3.13"
 description = "ARX A5 robot arm support for slobot (slobot.arx.a5)"
+dependencies = ["numpy"]
+
+[project.scripts]
+slobot-single-arm-joint-control = "slobot.arx.a5.joint_controller:main_single"
+slobot-dual-arm-joint-control = "slobot.arx.a5.joint_controller:main_dual"
 
 [tool.setuptools.packages.find]
 where = ["src"]
